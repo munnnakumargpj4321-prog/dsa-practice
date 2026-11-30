@@ -805,6 +805,7 @@ LeetCode Topics End
 | [1352-product-of-the-last-k-numbers](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1381-design-a-stack-with-increment-operation](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
@@ -1013,6 +1014,7 @@ LeetCode Topics End
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1381-design-a-stack-with-increment-operation](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -1488,6 +1490,7 @@ LeetCode Topics End
 | [0155-min-stack](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1381-design-a-stack-with-increment-operation](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [2671-frequency-tracker](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/2671-frequency-tracker/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
