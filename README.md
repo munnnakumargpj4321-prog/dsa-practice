@@ -1010,6 +1010,7 @@ LeetCode Topics End
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0143-reorder-list](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0143-reorder-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0155-min-stack](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0155-min-stack/) | Medium |
 | [0224-basic-calculator](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0224-basic-calculator/) | Hard |
 | [0225-implement-stack-using-queues](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0225-implement-stack-using-queues/) | Easy |
@@ -1306,6 +1307,7 @@ LeetCode Topics End
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0200-number-of-islands](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0200-number-of-islands/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
@@ -1560,6 +1562,7 @@ LeetCode Topics End
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
@@ -1576,6 +1579,7 @@ LeetCode Topics End
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0145-binary-tree-postorder-traversal](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
