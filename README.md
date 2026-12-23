@@ -674,6 +674,7 @@ LeetCode Topics End
 | [0038-count-and-say](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0065-valid-number](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0065-valid-number/) | Hard |
+| [0067-add-binary](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0067-add-binary/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0179-largest-number](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0179-largest-number/) | Medium |
 | [0224-basic-calculator](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0224-basic-calculator/) | Hard |
@@ -1038,6 +1039,7 @@ LeetCode Topics End
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0067-add-binary](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0067-add-binary/) | Medium |
 | [0258-add-digits](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0258-add-digits/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -1173,6 +1175,7 @@ LeetCode Topics End
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0007-reverse-integer/) | Medium |
 | [0048-rotate-image](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0048-rotate-image/) | Medium |
+| [0067-add-binary](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0067-add-binary/) | Medium |
 | [0172-factorial-trailing-zeroes](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0202-happy-number](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0204-count-primes/) | Medium |
@@ -1227,6 +1230,7 @@ LeetCode Topics End
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0090-subsets-ii/) | Medium |
 | [0137-single-number-ii](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0137-single-number-ii/) | Medium |
