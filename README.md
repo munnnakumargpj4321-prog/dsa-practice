@@ -1182,6 +1182,7 @@ LeetCode Topics End
 | [0224-basic-calculator](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0224-basic-calculator/) | Hard |
 | [0258-add-digits](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0258-add-digits/) | Easy |
 | [0282-expression-add-operators](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0282-expression-add-operators/) | Hard |
+| [0319-bulb-switcher](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0367-valid-perfect-square/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -1643,5 +1644,9 @@ LeetCode Topics End
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/munnnakumargpj4321-prog/dsa-practice/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
 ics End-->
